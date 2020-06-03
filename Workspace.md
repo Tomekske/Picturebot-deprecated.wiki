@@ -23,7 +23,7 @@ The workspace name and flow names can be adjusted, old flow names within shoot w
 
 <a href="https://imgur.com/hDlROjk"><img src="https://i.imgur.com/hDlROjk.gif" title="source: imgur.com" /></a>
 
-# Reorder workspace
+# Reorder workspaces
 
 When there are more than two workspaces the order within the comboBox can be changed, the first workspace within the listBox is the default workspace. The default workspace will be opened when the application starts.
 
