@@ -6,5 +6,5 @@
 
 * Add workspace
 * Edit workspace
-* Reorder workspace
+* Reorder workspaces
 * Delete workspace
