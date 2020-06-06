@@ -34,3 +34,11 @@ When there are more than two workspaces the order within the comboBox can be cha
 When a workspace is deleted it is only deleted from the configuration file and not from the filesystem
 
 <a href="https://imgur.com/BH3GLWJ"><img src="https://i.imgur.com/BH3GLWJ.gif" title="source: imgur.com" /></a>
+
+# Open workspace in explorer
+
+Opening the physical location of the workspace in the explore where all the shoots are stored on the drive
+
+    Shortcut: CTRL + W
+
+<a href="https://imgur.com/Gi6EDpA"><img src="https://i.imgur.com/Gi6EDpA.gif" title="source: imgur.com" /></a>
