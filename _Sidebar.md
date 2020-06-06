@@ -16,3 +16,4 @@
 * Rename shoot
 * Delete shoot
 * Open shoot in explorer
+* File settings
