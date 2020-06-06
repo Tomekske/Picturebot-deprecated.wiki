@@ -17,3 +17,7 @@
 ## Open shoot in explorer
 
 <a href="https://imgur.com/MCoN9zv"><img src="https://i.imgur.com/MCoN9zv.gif" title="source: imgur.com" /></a>
+
+## File settings
+
+<a href="https://imgur.com/FEop2Gw"><img src="https://i.imgur.com/FEop2Gw.png" title="source: imgur.com" /></a>
