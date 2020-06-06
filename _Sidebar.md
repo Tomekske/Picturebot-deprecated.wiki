@@ -8,3 +8,4 @@
 * Edit workspace
 * Reorder workspaces
 * Delete workspace
+* Open workspace in explorer
